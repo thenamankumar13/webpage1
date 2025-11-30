@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="submit.php" method="post">
+    <label for ="username">Name:</label>
+    <input type="text" id="username" name="username" placeholder="Enter your name"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+    <label for = "age">Age:</label> 
+    <input type="number" name="age" min="1" max="100"><br><br>
+    <input type="password" name="pwd"
+    placeholder="Enter password"><br><br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female">Female<br><br>
+    <input type="checkbox" name="subscribe"> Subscribe to Newsletter <br><br>
+    <input type="checkbox" name="subscribe">Okay <br><br>
+    <textarea name="message" rows="4" cols="50"> Default text inside.. 
+    </textarea><br><br>
+    <input type="submit" value="submit"><br><br>
+    <button type="submit" >Submit Form</button><br><br>
+    <button type="reset">Reset</button><br><br>
+    <button type="button" onclick="alert('Costom Action')">Click</button><br><br>
+    <label for="country">Choose a country:</label>
+    <select name="country" id="country">
+        <option value="india">India</option>
+        <option value="australia">Australia</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+    </select><br><br>
+    <select name="skills" multiple size="4">
+        <option value ="html">html</option>
+        <option value ="java">java</option>
+        <option value="css">css</option>
+        <option value="python">python</option>
+    </select><br><br>
+          <label for="resume">Select a file:</label>
+          <input type="file" id ="resume" name="resume"><br><br>
+          <input type="submit" 
+    </form>
+</body>
+</html>
